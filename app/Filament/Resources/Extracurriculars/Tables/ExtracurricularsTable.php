@@ -1,0 +1,40 @@
+<?php
+
+namespace App\Filament\Resources\Extracurriculars\Tables;
+
+use Filament\Actions\BulkActionGroup;
+use Filament\Actions\DeleteAction;
+use Filament\Actions\DeleteBulkAction;
+use Filament\Actions\EditAction;
+use Filament\Tables\Columns\ImageColumn;
+use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Table;
+
+class ExtracurricularsTable
+{
+    public static function configure(Table $table): Table
+    {
+        return $table
+            ->columns([
+                ImageColumn::make('extra_image')
+                    ->label('Foto Kegiatan Extrakurikuler')
+                    ->disk('public'),
+                TextColumn::make('extra_title')
+                    ->label('Nama'),
+                TextColumn::make('extra_desk')
+                    ->label('Deskripsi'),
+            ])
+            ->filters([
+                //
+            ])
+            ->recordActions([
+                EditAction::make(),
+                DeleteAction::make(),
+            ])
+            ->toolbarActions([
+                BulkActionGroup::make([
+                    DeleteBulkAction::make(),
+                ]),
+            ]);
+    }
+}

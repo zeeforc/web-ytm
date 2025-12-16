@@ -1,0 +1,71 @@
+.galery {
+    margin: 40px 20px 0 20px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.galery .heading {
+    width: 50%;
+    padding-bottom: 3rem;
+}
+
+.galery .heading h3 {
+    font-size: 3rem;
+    font-weight: bolder;
+    border-bottom: 3px solid #222;
+    font-family: "Times New Roman", Times, serif;
+}
+.galery .heading h3 span {
+    font-weight: 100;
+}
+
+.container {
+    width: 100%;
+    margin: 10px auto;
+    columns: 4;
+    column-gap: 10px;
+    padding: 0 1rem;
+}
+
+.container .box {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.container .box img {
+    max-width: 100%;
+    border: 15px;
+    transition: all 0.3s ease;
+    -webkit-transition: all 0.3s ease;
+    -moz-transition: all 0.3s ease;
+    -ms-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+}
+.container .box img:hover {
+    transform: scale3d(1.03, 1.03, 1);
+}
+
+/* Responsivitas untuk layar kecil */
+@media screen and (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 10px;
+    }
+}
+
+/* Responsivitas untuk layar sangat kecil */
+@media screen and (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.flek-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 50vh;
+    flex-direction: column;
+}

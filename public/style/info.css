@@ -1,0 +1,60 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  background-color: #0056b3;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.PPDB {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 1rem 2rem;
+  gap: 3rem;
+}
+.PPDB img{
+  width: 80%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .PPDB {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+}
+
+@media screen and (max-width: 430) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .main-info h2,
+  .kurikulum h2,
+  .extrakurikuler h2,
+  .fasilitas h2 {
+    font-size: 1.5rem;
+  }
+}

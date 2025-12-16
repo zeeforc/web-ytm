@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* General Styles */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.animasi {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-image: url("../assets/image/pp.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.animasi h2 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 5rem;
+}
+
+/* Tentang Kami Section */
+
+h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+#tentang-kami {
+    background-color: #f8f9fa;
+}
+
+#tentang-kami img {
+    border-radius: 8px;
+}
+
+/* Visi dan Misi Section */
+#visi-misi {
+    background-color: #e9ecef;
+}
+
+#visi-misi h4 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+#visi-misi ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+/* Struktur Sekolah */
+
+main {
+    background-color: rgb(255, 255, 255);
+    height: auto;
+}
+
+h1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-family: "Ribeye Marrow", serif;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: #000000;
+}
+
+.kepala-sekolah img {
+    width: 140px;
+    height: 200px;
+}
+
+.kepala-sekolah h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 1.5rem;
+}
+.tenaga-pendidik {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.tenaga-pendidik img {
+    width: 100px;
+    height: 150px;
+}
+
+.tenaga-pendidik-item p {
+    margin-top: 0.5rem;
+}
